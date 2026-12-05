@@ -1,0 +1,20 @@
+# rules-horror-story-skill
+
+> An agent skill (Claude Code plugin, skills CLI, or paste SKILL.md into any chat assistant) that writes rules horror story scripts for vertical shorts, with a zero-dependency Node script checker. CC BY 4.0, by ViewGum.
+
+- Rules horror is a horror story told through a list of rules a narrator must follow, at a night shift, a house or a camp; each rule implies a danger it never shows, and the turn comes when one is broken, contradicted or a lie.
+- Measured on 71 YouTube narrations (November 26, 2026): median about 22 minutes, median 6 numbered rules, median 143 words a minute; only 10 ran three minutes or less.
+- A short holds three to five rules; a minute about four. One-minute template: setting and warning (0 to 5 s), the rules one a line (5 to 30 s), the problem (30 to 40 s), the rule broken (40 to 52 s), the turn and one new rule (52 to 60 s).
+- Rules: specific (a time, a number, an object or a place), never explained, breakable by accident or kindness, one quiet clash.
+- Keep the danger implied; no part 2, no moral, no ask to follow.
+
+## Files
+- [SKILL.md](https://github.com/viewgum/rules-horror-story-skill/blob/main/skills/rules-horror-story/SKILL.md): the method
+- [template.md](https://github.com/viewgum/rules-horror-story-skill/blob/main/skills/rules-horror-story/template.md): the one-minute template and a chat prompt
+- [check.mjs](https://github.com/viewgum/rules-horror-story-skill/blob/main/skills/rules-horror-story/check.mjs): the script checker
+- [examples](https://github.com/viewgum/rules-horror-story-skill/tree/main/examples): two worked scripts
+
+## Sources
+- [What is rules horror?](https://viewgum.com/guides/what-is-rules-horror)
+- [How to make a rules horror video](https://viewgum.com/guides/how-to-make-a-rules-horror-video)
+- [Rules horror ideas](https://viewgum.com/guides/rules-horror-ideas)

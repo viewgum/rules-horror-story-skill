@@ -1,0 +1,18 @@
+{
+  "name": "viewgum-rules-horror",
+  "owner": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "description": "ViewGum's rules horror story skill.",
+  "plugins": [
+    {
+      "name": "rules-horror-story-skill",
+      "source": "./",
+      "description": "Writes rules horror story scripts for vertical shorts: a setting with a keeper, three to five unexplained rules, the problem, the broken rule and the turn, checked by a script checker.",
+      "homepage": "https://github.com/viewgum/rules-horror-story-skill",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

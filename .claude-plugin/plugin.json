@@ -1,0 +1,14 @@
+{
+  "name": "rules-horror-story-skill",
+  "description": "Writes rules horror story scripts for vertical shorts: a setting with a keeper, three to five unexplained rules, the problem, the broken rule and the turn, checked by a script checker.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "homepage": "https://github.com/viewgum/rules-horror-story-skill",
+  "repository": "https://github.com/viewgum/rules-horror-story-skill",
+  "license": "CC-BY-4.0",
+  "keywords": ["rules-horror", "horror-stories", "creepypasta", "storytelling", "script", "short-form-video", "tiktok", "youtube-shorts", "instagram-reels"]
+}

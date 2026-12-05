@@ -1,0 +1,14 @@
+{
+  "name": "rules-horror-story-skill",
+  "private": true,
+  "type": "module",
+  "description": "An agent skill that writes rules horror story scripts for vertical shorts, with a zero-dependency script checker.",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node test.mjs",
+    "check": "node skills/rules-horror-story/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
