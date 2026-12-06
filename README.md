@@ -80,7 +80,9 @@ and the five-question test. The two example scripts are written from two of thos
 own setting and rules before you post: a list too close to a known story reads as a copy.
 
 For stories built on one impossible rule of a whole town, see
-[viewgum/in-this-town-story-skill](https://github.com/viewgum/in-this-town-story-skill).
+[viewgum/in-this-town-story-skill](https://github.com/viewgum/in-this-town-story-skill). More skills with a template and a
+checker: [stickman history videos](https://github.com/viewgum/stickman-history-video-skill) and
+[quiz shorts](https://github.com/viewgum/quiz-shorts-skill).
 
 ## License
 
